@@ -1,0 +1,17 @@
+---
+// Inline Lucide icon (https://lucide.dev), rendered at build time: no icon font,
+// no client-side JS. Icons are decorative, so they are hidden from screen readers.
+import * as icons from 'lucide-static';
+
+interface Props {
+  name: keyof typeof icons;
+  class?: string;
+}
+
+const { name, class: className } = Astro.props;
+const svg = (icons[name] as string)
+  .replace(/class="[^"]*"/, `class="${className ?? ''}"`)
+  .replace('<svg', '<svg aria-hidden="true" focusable="false"');
+---
+
+<Fragment set:html={svg} />

@@ -1,0 +1,68 @@
+---
+import Icon from './Icon.astro';
+import type { Dictionary } from '../i18n/types';
+
+interface Props { t: Dictionary }
+const { t } = Astro.props;
+const { intro, offers, immersion } = t.prices;
+---
+
+<section id="prices" class="section bg-paper">
+  <div class="container-page">
+    <h2 class="section-heading" data-animate>{t.prices.heading}</h2>
+    <p class="section-subheading" data-animate style="--delay: 100ms">{t.prices.subheading}</p>
+
+    <!-- Free first call: the main entry point -->
+    <article
+      class="price-card price-card-dark mb-5 md:flex-row md:items-center md:justify-between md:gap-10 md:p-8"
+      data-animate
+    >
+      <div class="max-w-2xl">
+        <span class="price-label">{intro.label}</span>
+        <h3>{intro.title}</h3>
+        <p class="price-amount">{intro.price}</p>
+        <p class="mt-3 mb-0 leading-relaxed text-neutral-300">{intro.text}</p>
+        <p class="mt-3 mb-0 flex items-center gap-2 text-sm text-white">
+          <Icon name="Gift" class="h-4 w-4 shrink-0" />
+          {intro.bonus}
+        </p>
+      </div>
+      <a href="#contact" class="btn btn-light mt-6 shrink-0 md:mt-0">
+        {intro.button}
+        <Icon name="ArrowRight" />
+      </a>
+    </article>
+
+    <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      {offers.map((o, i) => (
+        <article class="price-card" data-animate style={`--delay: ${i * 75}ms`}>
+          <h3>{o.title}</h3>
+          <p class="price-amount">{o.price} {o.unit && <span>{o.unit}</span>}</p>
+          <p class="price-text">{o.description}</p>
+          {o.extra && <p class="price-extra" set:html={o.extra} />}
+          <a href="#contact" class="price-link" aria-label={`${t.prices.book}: ${o.title}`}>
+            {t.prices.book}
+            <Icon name="ArrowRight" />
+          </a>
+        </article>
+      ))}
+    </div>
+
+    <article
+      class="price-card price-card-dark mt-5 md:grid md:grid-cols-[1fr_auto] md:items-center md:gap-10 md:p-8"
+      data-animate
+    >
+      <div>
+        <span class="price-label">{immersion.label}</span>
+        <h3>{immersion.title}</h3>
+        <p class="price-amount">{immersion.price}</p>
+        <p class="mt-3 mb-0 max-w-2xl leading-relaxed text-neutral-300">{immersion.description}</p>
+        {immersion.extra && <p class="price-extra" set:html={immersion.extra} />}
+      </div>
+      <a href="#contact" class="btn btn-light mt-6 md:mt-0">
+        {t.prices.book}
+        <Icon name="ArrowRight" />
+      </a>
+    </article>
+  </div>
+</section>

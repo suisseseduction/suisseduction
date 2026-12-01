@@ -1,7 +1,0 @@
-
-User-Agent: Googlebot
-Allow: /
-Allow: .js
-Allow: .css
-
-Sitemap: https://suisseduction.ch/sitemap.txt

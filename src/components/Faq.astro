@@ -1,0 +1,26 @@
+---
+import Icon from './Icon.astro';
+import type { Dictionary } from '../i18n/types';
+
+interface Props { t: Dictionary }
+const { t } = Astro.props;
+---
+
+<section id="faq" class="section bg-white">
+  <div class="container-page max-w-3xl">
+    <h2 class="section-heading" data-animate>{t.faq.heading}</h2>
+    <p class="section-subheading" data-animate style="--delay: 100ms">{t.faq.subheading}</p>
+
+    <div class="border-t border-line" data-animate>
+      {t.faq.items.map((item) => (
+        <details class="faq-item">
+          <summary>
+            <span>{item.q}</span>
+            <Icon name="Plus" />
+          </summary>
+          <p class="faq-answer" set:html={item.a} />
+        </details>
+      ))}
+    </div>
+  </div>
+</section>

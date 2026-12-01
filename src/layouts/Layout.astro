@@ -1,0 +1,118 @@
+---
+import '../styles/global.css';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+import type { Dictionary } from '../i18n/types';
+
+interface Props {
+  t: Dictionary;
+  title: string;
+  description: string;
+  /** Path of this page in each language, used for hreflang and the language switch. */
+  alternates: { fr: string; en: string };
+  /** Adds the business structured data (home pages only). */
+  structuredData?: boolean;
+  noindex?: boolean;
+}
+
+const { t, title, description, alternates, structuredData = false, noindex = false } = Astro.props;
+
+const site = Astro.site!;
+const canonical = new URL(alternates[t.locale], site).href;
+const ogImage = new URL(`/og/og-${t.locale}.jpg`, site).href;
+const otherOgLocale = t.locale === 'fr' ? 'en_CH' : 'fr_CH';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfessionalService',
+  name: 'Suisse Seduction',
+  url: new URL(alternates[t.locale], site).href,
+  description,
+  email: 'info@suisseduction.ch',
+  image: ogImage,
+  logo: new URL('/icons/icon-512.png', site).href,
+  priceRange: 'CHF 90 - 2400',
+  currenciesAccepted: 'CHF',
+  inLanguage: t.htmlLang,
+  areaServed: [
+    { '@type': 'City', name: 'Lausanne' },
+    { '@type': 'City', name: t.locale === 'fr' ? 'Genève' : 'Geneva' },
+  ],
+  address: { '@type': 'PostalAddress', addressCountry: 'CH' },
+};
+---
+
+<!doctype html>
+<html lang={t.htmlLang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script is:inline>document.documentElement.classList.add('js');</script>
+
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex" />}
+
+    <link rel="alternate" hreflang="fr-CH" href={new URL(alternates.fr, site).href} />
+    <link rel="alternate" hreflang="en-CH" href={new URL(alternates.en, site).href} />
+    <link rel="alternate" hreflang="x-default" href={new URL(alternates.fr, site).href} />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Suisse Seduction" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content={t.ogLocale} />
+    <meta property="og:locale:alternate" content={otherOgLocale} />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <meta name="theme-color" content="#171717" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/icons/favicon-48.png" />
+    <link rel="apple-touch-icon" href="/icons/icon-180.png" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+
+    <meta name="msvalidate.01" content="3A5E1F7ECA4D4727E790537FA91ACA95" />
+
+    {structuredData && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">{t.a11y.skipToContent}</a>
+    <Nav t={t} alternates={alternates} />
+    <main id="main">
+      <slot />
+    </main>
+    <Footer t={t} alternates={alternates} />
+
+    <script>
+      // Navbar shadow once the page is scrolled.
+      const nav = document.querySelector<HTMLElement>('.site-nav');
+      const updateNav = () => nav?.classList.toggle('is-scrolled', window.scrollY > 40);
+      window.addEventListener('scroll', updateNav, { passive: true });
+      updateNav();
+
+      // Reveal sections as they scroll into view.
+      const animated = document.querySelectorAll<HTMLElement>('[data-animate]');
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) {
+        animated.forEach((el) => el.classList.add('is-visible'));
+      } else {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12, rootMargin: '0px 0px -40px 0px' },
+        );
+        animated.forEach((el) => observer.observe(el));
+      }
+    </script>
+  </body>
+</html>

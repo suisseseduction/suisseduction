@@ -1,0 +1,50 @@
+---
+// The form itself (fields, endpoint, privacy note) is intentionally unchanged
+// from the previous site. See AGENT.md before editing it.
+import type { Dictionary } from '../i18n/types';
+
+interface Props { t: Dictionary }
+const { t } = Astro.props;
+const f = t.contact.fields;
+---
+
+<section
+  id="contact"
+  class="section text-white"
+  style="background: radial-gradient(ellipse at 50% 0%, #333 0, #171717 58%)"
+>
+  <div class="container-page">
+    <h2 class="section-heading !text-white" data-animate>{t.contact.heading}</h2>
+    <p class="section-subheading !text-neutral-300" data-animate style="--delay: 100ms">
+      {t.contact.subheading.map((line, i) => (<>{i > 0 && <br />}{line}</>))}
+    </p>
+
+    <form
+      action="https://formspree.io/f/xqaawzdl"
+      method="POST"
+      name="contactForm"
+      class="contact-form"
+      data-animate
+      style="--delay: 200ms"
+    >
+      <p class="privacy-note">{t.contact.privacyNote}</p>
+      <div class="grid gap-6 md:grid-cols-2">
+        <div>
+          <input type="text" name="name" required class="form-input" placeholder={f.name} aria-label={f.name} />
+        </div>
+        <div>
+          <input type="email" name="email" required class="form-input" placeholder={f.email} aria-label={f.email} />
+        </div>
+        <div>
+          <input type="tel" name="phone" required class="form-input" placeholder={f.phone} aria-label={f.phone} />
+        </div>
+        <div class="md:col-span-2">
+          <textarea name="message" rows="6" required class="form-input" placeholder={f.message} aria-label={f.message}></textarea>
+        </div>
+        <div class="text-center md:col-span-2">
+          <button type="submit" class="btn btn-light px-10 text-base">{t.contact.submit}</button>
+        </div>
+      </div>
+    </form>
+  </div>
+</section>
