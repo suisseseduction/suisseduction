@@ -1,0 +1,61 @@
+---
+import { Image } from 'astro:assets';
+import Icon from './Icon.astro';
+import logoMark from '../assets/logo-mark.png';
+import type { Dictionary } from '../i18n/types';
+
+interface Props {
+  t: Dictionary;
+  alternates: { fr: string; en: string };
+}
+
+const { t, alternates } = Astro.props;
+const home = t.locale === 'fr' ? '/' : '/en/';
+const year = new Date().getFullYear();
+const links = [
+  { href: `${home}#about`, label: t.nav.process },
+  { href: `${home}#services`, label: t.nav.services },
+  { href: `${home}#prices`, label: t.nav.prices },
+  { href: `${home}#faq`, label: t.nav.faq },
+  { href: `${home}#contact`, label: t.nav.contact },
+];
+---
+
+<footer class="border-t border-white/10 bg-ink-deep text-neutral-400">
+  <div class="container-page grid gap-10 py-14 md:grid-cols-[1.4fr_1fr_1fr]">
+    <div>
+      <a href={home} class="brand-lockup" aria-label={t.a11y.home}>
+        <Image src={logoMark} alt="" height={80} class="brand-mark" />
+        <span class="brand-wordmark" aria-hidden="true">
+          <span>SUISSE</span>
+          <span>SEDUCTION</span>
+        </span>
+      </a>
+      <p class="mt-5 max-w-xs leading-relaxed">{t.footer.tagline}</p>
+    </div>
+
+    <nav aria-label={t.a11y.mainNav}>
+      <ul class="grid gap-2.5">
+        {links.map((l) => <li><a href={l.href} class="hover:text-white">{l.label}</a></li>)}
+      </ul>
+    </nav>
+
+    <div class="grid content-start gap-3">
+      <a href="mailto:info@suisseduction.ch" class="inline-flex items-center gap-2 hover:text-white">
+        <Icon name="Mail" class="h-4 w-4" />
+        info@suisseduction.ch
+      </a>
+      <p class="flex items-center gap-2">
+        <a href={alternates.fr} hreflang="fr" lang="fr" class:list={['hover:text-white', t.locale === 'fr' && 'text-white']}>Français</a>
+        <span aria-hidden="true">/</span>
+        <a href={alternates.en} hreflang="en" lang="en" class:list={['hover:text-white', t.locale === 'en' && 'text-white']}>English</a>
+      </p>
+      <a href={t.legalPath} class="hover:text-white">{t.footer.legal}</a>
+    </div>
+  </div>
+  <div class="border-t border-white/5">
+    <p class="container-page py-6 text-sm text-neutral-500">
+      © {year} Suisse Seduction. {t.footer.rights}
+    </p>
+  </div>
+</footer>

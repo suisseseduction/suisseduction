@@ -1,0 +1,29 @@
+---
+import Layout from '../layouts/Layout.astro';
+import type { Dictionary } from '../i18n/types';
+
+interface Props {
+  t: Dictionary;
+  title: string;
+  description: string;
+  updated: string;
+}
+const { t, title, description, updated } = Astro.props;
+---
+
+<Layout
+  t={t}
+  title={`${title} | Suisse Seduction`}
+  description={description}
+  alternates={{ fr: '/mentions-legales/', en: '/en/legal-notice/' }}
+>
+  <section class="bg-white pt-32 pb-20">
+    <div class="container-page max-w-3xl">
+      <h1 class="m-0 text-3xl md:text-4xl">{title}</h1>
+      <p class="mt-3 text-sm text-muted">{updated}</p>
+      <div class="prose-legal">
+        <slot />
+      </div>
+    </div>
+  </section>
+</Layout>

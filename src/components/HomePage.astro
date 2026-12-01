@@ -1,0 +1,30 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Hero from './Hero.astro';
+import Process from './Process.astro';
+import CtaBand from './CtaBand.astro';
+import Services from './Services.astro';
+import Pricing from './Pricing.astro';
+import Faq from './Faq.astro';
+import Contact from './Contact.astro';
+import type { Dictionary } from '../i18n/types';
+
+interface Props { t: Dictionary }
+const { t } = Astro.props;
+---
+
+<Layout
+  t={t}
+  title={t.meta.title}
+  description={t.meta.description}
+  alternates={{ fr: '/', en: '/en/' }}
+  structuredData
+>
+  <Hero t={t} />
+  <Process t={t} />
+  <CtaBand t={t} />
+  <Services t={t} />
+  <Pricing t={t} />
+  <Faq t={t} />
+  <Contact t={t} />
+</Layout>

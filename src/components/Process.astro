@@ -1,0 +1,94 @@
+---
+import type { Dictionary } from '../i18n/types';
+
+interface Props { t: Dictionary }
+const { t } = Astro.props;
+const id = (i: number) => `process-${t.locale}-${String(i + 1).padStart(2, '0')}`;
+const num = (i: number) => String(i + 1).padStart(2, '0');
+---
+
+<section id="about" class="section bg-paper">
+  <div class="container-page">
+    <h2 class="section-heading" data-animate>{t.process.heading}</h2>
+    <p class="section-subheading" data-animate style="--delay: 100ms">{t.process.subheading}</p>
+
+    <div class="process-stepper" data-process>
+      {t.process.steps.map((_, i) => (
+        <input class="process-choice" type="radio" name={`process-${t.locale}`} id={id(i)} checked={i === 0} />
+      ))}
+
+      <div class="process-navigation" role="group" aria-label={t.a11y.processSteps}>
+        {t.process.steps.map((step, i) => (
+          <label class="process-step" for={id(i)}>
+            <span class="process-step-number">{num(i)}</span>
+            <span class="process-step-title">{step.title}</span>
+          </label>
+        ))}
+      </div>
+
+      <div class="process-panels">
+        {t.process.steps.map((step, i) => (
+          <article class="process-panel" aria-label={step.title}>
+            <div class="process-panel-copy">
+              <h3 class="process-panel-title">{num(i)} · {step.title}</h3>
+              <p class="process-panel-eyebrow">{step.eyebrow}</p>
+              {step.paragraphs.map((p) => <p set:html={p} />)}
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  // Let visitors discover each step without clicking: rotate every 4 s while
+  // the stepper is visible, and stop for good once they interact with it.
+  const stepper = document.querySelector<HTMLElement>('[data-process]');
+  if (
+    stepper &&
+    window.matchMedia('(min-width: 768px)').matches &&
+    !window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  ) {
+    const choices = Array.from(stepper.querySelectorAll<HTMLInputElement>('.process-choice'));
+    let timer: number | undefined;
+    let paused = false;
+    let interacted = false;
+    let inView = false;
+
+    const stop = () => {
+      window.clearInterval(timer);
+      timer = undefined;
+    };
+    const start = () => {
+      if (timer || paused || interacted || !inView) return;
+      timer = window.setInterval(() => {
+        const active = choices.findIndex((c) => c.checked);
+        choices[(active + 1) % choices.length].checked = true;
+      }, 4000);
+    };
+    const markInteracted = () => {
+      interacted = true;
+      stop();
+    };
+
+    choices.forEach((c) => c.addEventListener('change', markInteracted));
+    stepper.addEventListener('click', (e) => {
+      if ((e.target as Element).closest('.process-step')) markInteracted();
+    });
+    stepper.addEventListener('pointerenter', () => { paused = true; stop(); });
+    stepper.addEventListener('pointerleave', () => { paused = false; start(); });
+    stepper.addEventListener('focusin', () => { paused = true; stop(); });
+    stepper.addEventListener('focusout', (e) => {
+      if (!stepper.contains(e.relatedTarget as Node)) { paused = false; start(); }
+    });
+
+    new IntersectionObserver(
+      ([entry]) => {
+        inView = entry.isIntersecting;
+        inView ? start() : stop();
+      },
+      { threshold: 0.25 },
+    ).observe(stepper);
+  }
+</script>
