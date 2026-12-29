@@ -1,6 +1,9 @@
 ---
-// The form itself (fields, endpoint, privacy note) is intentionally unchanged
-// from the previous site. See AGENT.md before editing it.
+// The visible fields, endpoint and privacy note are intentionally unchanged
+// from the previous site. See AGENT.md before editing them.
+// The script below sends the form in the background so visitors stay on the
+// site; without JS it posts normally and Formspree shows its own page.
+import Icon from './Icon.astro';
 import type { Dictionary } from '../i18n/types';
 
 interface Props { t: Dictionary }
@@ -26,7 +29,10 @@ const f = t.contact.fields;
       class="contact-form"
       data-animate
       style="--delay: 200ms"
+      data-sending={t.contact.sending}
     >
+      {/* Language of Formspree's own pages, for visitors who end up on them. */}
+      <input type="hidden" name="_language" value={t.locale} />
       <p class="privacy-note">{t.contact.privacyNote}</p>
       <div class="grid gap-6 md:grid-cols-2">
         <div>
@@ -43,8 +49,63 @@ const f = t.contact.fields;
         </div>
         <div class="text-center md:col-span-2">
           <button type="submit" class="btn btn-light px-10 text-base">{t.contact.submit}</button>
+          <p class="form-error" role="alert" data-form-error hidden><span set:html={t.contact.error} /></p>
         </div>
       </div>
     </form>
+
+    <div class="contact-form form-success" tabindex="-1" data-form-success hidden>
+      <Icon name="CircleCheck" class="form-success-icon" />
+      <h3>{t.contact.success.title}</h3>
+      <p>{t.contact.success.text}</p>
+    </div>
   </div>
 </section>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('form[name="contactForm"]');
+  const success = document.querySelector<HTMLElement>('[data-form-success]');
+  const error = form?.querySelector<HTMLElement>('[data-form-error]');
+  const button = form?.querySelector<HTMLButtonElement>('button[type="submit"]');
+
+  if (form && success && error && button) {
+    const label = button.textContent;
+
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      if (button.disabled) return;
+      error.hidden = true;
+      button.disabled = true;
+      button.textContent = form.dataset.sending ?? label;
+
+      let status = 0;
+      try {
+        const response = await fetch(form.action, {
+          method: 'POST',
+          body: new FormData(form),
+          headers: { Accept: 'application/json' },
+        });
+        status = response.status;
+      } catch {
+        // Network failure: status stays 0 and the error message is shown.
+      }
+
+      if (status >= 200 && status < 300) {
+        form.reset();
+        form.hidden = true;
+        success.hidden = false;
+        success.focus({ preventScroll: true });
+        success.scrollIntoView({ block: 'center' });
+      } else if (status === 403) {
+        // Formspree can refuse background requests, for example when its captcha
+        // is enabled. Post normally so the message is not lost.
+        form.submit();
+        return;
+      } else {
+        error.hidden = false;
+      }
+      button.disabled = false;
+      button.textContent = label;
+    });
+  }
+</script>

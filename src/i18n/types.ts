@@ -108,6 +108,11 @@ export interface Dictionary {
     privacyNote: string;
     fields: { name: string; email: string; phone: string; message: string };
     submit: string;
+    /** Button label while the message is being sent. */
+    sending: string;
+    success: { title: string; text: string };
+    /** Shown when sending fails. May contain <a>. */
+    error: string;
   };
   footer: {
     tagline: string;

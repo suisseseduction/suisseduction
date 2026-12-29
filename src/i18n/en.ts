@@ -230,6 +230,13 @@ const en: Dictionary = {
       message: 'Your message *',
     },
     submit: 'Send',
+    sending: 'Sending…',
+    success: {
+      title: 'Thank you, your message has been sent!',
+      text: 'I will get back to you as soon as possible, with your free seduction guide.',
+    },
+    error:
+      'Your message could not be sent. Please try again in a moment or write to me at <a href="mailto:info@suisseduction.ch">info@suisseduction.ch</a>.',
   },
   footer: {
     tagline: 'Private dating coaching in Lausanne and Geneva.',

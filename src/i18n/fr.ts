@@ -230,6 +230,13 @@ const fr: Dictionary = {
       message: 'Ton message *',
     },
     submit: 'Envoyer',
+    sending: 'Envoi en cours…',
+    success: {
+      title: 'Merci, ton message est envoyé !',
+      text: 'Je te réponds dès que possible, avec ton guide de séduction gratuit.',
+    },
+    error:
+      'Ton message n\'a pas pu être envoyé. Réessaie dans un instant ou écris-moi à <a href="mailto:info@suisseduction.ch">info@suisseduction.ch</a>.',
   },
   footer: {
     tagline: 'Coaching privé en séduction à Lausanne et Genève.',

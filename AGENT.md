@@ -142,7 +142,11 @@ Home page sections, in order (`src/components/`):
 <form action="https://formspree.io/f/xqaawzdl" method="POST">
 ```
 
-Fields: name, email, phone, message (all `required`, native browser validation). The privacy note above the form and the field set were deliberately left unchanged in the 2026 redesign; do not change them without the user's explicit request. Changing the endpoint or field names also requires updating the Formspree dashboard.
+Fields: name, email, phone, message (all `required`, native browser validation). The privacy note above the form and the field set were deliberately left unchanged in the 2026 redesign; do not change them without the user's explicit request.
+
+A small script in the component sends the form with `fetch`, so visitors stay on the site and see a confirmation or error in their language (`contact.success` / `contact.error` in the dictionaries). If Formspree refuses the background request (403, for example when its captcha is enabled), or if JS is unavailable, the form posts normally and Formspree shows its own page. The hidden `_language` field sets the language of that page.
+
+The address that receives submissions is set in the Formspree dashboard, not in this repo. Changing the endpoint or field names also requires updating the Formspree dashboard.
 
 ### SEO and discovery
 

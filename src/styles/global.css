@@ -621,6 +621,13 @@
   .form-input::placeholder { color: #c1ccd4; opacity: 1; }
   .form-input:focus { border-color: #aaa; background: rgb(255 255 255 / 12%); outline: none; }
   textarea.form-input { min-height: 10rem; resize: vertical; }
+  .contact-form .btn:disabled { opacity: 0.6; cursor: wait; transform: none; }
+  .form-error { margin: 1.25rem 0 0; color: #ffb4a9; line-height: 1.6; }
+  .form-error a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+  .form-success { text-align: center; outline: none; }
+  .form-success h3 { margin: 1rem 0 0.75rem; color: #fff; font-size: 1.35rem; line-height: 1.35; }
+  .form-success p { margin: 0; color: #ccc; line-height: 1.7; }
+  .form-success-icon { width: 3rem; height: 3rem; margin-inline: auto; color: #fff; }
 
   /* Legal pages */
   .prose-legal h2 {
