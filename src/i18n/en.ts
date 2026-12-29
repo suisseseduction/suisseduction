@@ -5,7 +5,7 @@ const en: Dictionary = {
   htmlLang: 'en-CH',
   ogLocale: 'en_CH',
   meta: {
-    title: 'Private dating and seduction coach in Lausanne and Geneva | Suisse Seduction',
+    title: 'Dating and seduction coach in Lausanne and Geneva | Suisse Seduction',
     description:
       'Private dating coaching in French-speaking Switzerland: online or in-person sessions in Lausanne and Geneva, dating apps and text game. Free first call.',
   },
@@ -27,7 +27,7 @@ const en: Dictionary = {
     book: 'Free call',
   },
   hero: {
-    eyebrow: 'Private coaching · Lausanne and Geneva',
+    eyebrow: 'Dating and seduction coach · Lausanne and Geneva',
     title: 'Build confidence and create real connections.',
     lead: 'Personalized coaching, online or in the field, to approach, talk and connect naturally. Discreet and at your own pace.',
     primaryCta: 'Book your free call',

@@ -5,7 +5,7 @@ const fr: Dictionary = {
   htmlLang: 'fr-CH',
   ogLocale: 'fr_CH',
   meta: {
-    title: 'Coach privé en séduction à Lausanne et Genève | Suisse Seduction',
+    title: 'Coach en séduction à Lausanne et Genève | Suisse Seduction',
     description:
       'Coaching privé en séduction en Suisse romande : séances en ligne ou sur le terrain à Lausanne et Genève, apps de rencontre et text game. Premier appel gratuit.',
   },
@@ -27,7 +27,7 @@ const fr: Dictionary = {
     book: 'Appel gratuit',
   },
   hero: {
-    eyebrow: 'Coaching privé · Lausanne et Genève',
+    eyebrow: 'Coach en séduction · Lausanne et Genève',
     title: 'Gagne en assurance et crée de vraies rencontres.',
     lead: 'Un coaching personnalisé, en ligne ou sur le terrain, pour aborder, échanger et séduire avec naturel. Discret et adapté à ton rythme.',
     primaryCta: "Réserver l'appel gratuit",
