@@ -42,7 +42,7 @@ const fr: Dictionary = {
         title: 'Mon approche',
         eyebrow: "Une méthode fondée sur l'expérience",
         paragraphs: [
-          "Après <strong>12 années d'étude et de pratique menées avec passion</strong>, j'ai obtenu de très bons résultats dans ma propre vie amoureuse. Depuis plusieurs années, j'accompagne également des clients et les aide à progresser dans leur parcours amoureux.",
+          "Après <strong>13 années d'étude et de pratique menées avec passion</strong>, j'ai obtenu de très bons résultats dans ma propre vie amoureuse. Depuis plusieurs années, j'accompagne également des clients et les aide à progresser dans leur parcours amoureux.",
           "Fort de cette expérience, j'ai développé <strong>une approche simple et concrète</strong>, ainsi que des exercices ciblés et adaptés à tes objectifs.",
         ],
       },
@@ -59,7 +59,7 @@ const fr: Dictionary = {
         eyebrow: 'Un accompagnement adapté à toi',
         paragraphs: [
           'Si tu souhaites continuer, je prépare <strong>un programme adapté à tes objectifs</strong>.',
-          "Tu reçois aussi un guide pratique qui présente les étapes de ma méthode, <strong>de la première approche à la construction d'une relation plus profonde, fondée sur la complicité et l'intimité</strong>.",
+          "Il s'appuie sur ma méthode, présentée dans le guide que tu reçois avec ma première réponse, <strong>de la première approche à la construction d'une relation plus profonde, fondée sur la complicité et l'intimité</strong>.",
         ],
       },
       {
@@ -92,7 +92,7 @@ const fr: Dictionary = {
       {
         icon: 'BookOpen',
         title: 'Théorie simplifiée',
-        text: "Un guide clair, étape par étape, pour aborder, créer une connexion et faire évoluer l'échange. Je l'enrichis depuis cinq ans à partir de mon expérience.",
+        text: "Un guide clair, étape par étape, pour aborder, créer une connexion et faire évoluer l'échange, fondé sur 13 ans d'étude et de pratique.",
       },
       {
         icon: 'Sparkles',
@@ -107,7 +107,7 @@ const fr: Dictionary = {
       {
         icon: 'Smartphone',
         title: 'Apps de rencontre',
-        text: 'Photos, présentation et premiers messages sur Tinder ou Bumble, pour montrer qui tu es sans jouer un personnage.',
+        text: 'Photos, présentation et premiers messages sur Tinder, Bumble ou Hinge, pour montrer qui tu es sans jouer un personnage.',
       },
       {
         icon: 'MapPin',
@@ -121,6 +121,23 @@ const fr: Dictionary = {
       },
     ],
   },
+  guide: {
+    label: 'Le guide offert',
+    heading: 'La méthode Suisse Seduction',
+    text: 'Un guide PDF en 14 chapitres, de la première approche à la relation, avec un plan de pratique sur quatre semaines.',
+    topicsLabel: 'Au programme',
+    topics: [
+      'Les règles de base, avec le respect avant tout',
+      'Langage corporel et contact',
+      'Lire ses signaux',
+      'Daygame et nightgame',
+      'Messages et applications de rencontre',
+      'Proposer un rendez-vous',
+    ],
+    button: 'Recevoir le guide',
+    note: 'Gratuit, envoyé par e-mail avec ma première réponse.',
+    coverAlt: 'Couverture du guide La méthode Suisse Seduction',
+  },
   prices: {
     heading: 'Tarifs',
     subheading: 'Des formules claires, en francs suisses. Tout commence par un appel gratuit.',
@@ -129,7 +146,7 @@ const fr: Dictionary = {
       title: 'Premier échange',
       price: 'Gratuit',
       text: 'Un appel vidéo de 20 minutes pour faire le point sur tes objectifs et voir si le coaching te convient.',
-      bonus: 'Inclus : mon guide de séduction en PDF, offert.',
+      bonus: 'Offert : mon guide de séduction en PDF, envoyé avec ma première réponse.',
       button: "Réserver l'appel gratuit",
     },
     offers: [
@@ -137,7 +154,7 @@ const fr: Dictionary = {
         title: 'Coaching en ligne',
         price: '90 CHF',
         unit: '/ heure',
-        description: 'Appel vidéo consacré à tes questions : rencontres, messages ou applications comme Tinder et Bumble.',
+        description: 'Appel vidéo consacré à tes questions : rencontres, messages ou applications comme Tinder, Bumble et Hinge.',
       },
       {
         title: 'Nightgame, pub ou club',
@@ -164,7 +181,7 @@ const fr: Dictionary = {
       price: '2400 CHF',
       description:
         'Un week-end de coaching, du vendredi soir au dimanche soir, dans la ville de ton choix.',
-      extra: '<strong>Garantie satisfait ou remboursé.</strong>',
+      extra: '<strong>Remboursé si tu n’obtiens pas de résultats.</strong>',
     },
     book: 'Réserver',
   },
@@ -178,7 +195,7 @@ const fr: Dictionary = {
       },
       {
         q: 'Comment se passe le premier appel ?',
-        a: "C'est un appel vidéo gratuit de 20 minutes, sans engagement. Tu m'expliques ce que tu souhaites améliorer et nous voyons ensemble si le coaching te convient. Tu reçois aussi mon guide de séduction en PDF.",
+        a: "C'est un appel vidéo gratuit de 20 minutes, sans engagement. Tu m'expliques ce que tu souhaites améliorer et nous voyons ensemble si le coaching te convient. Tu reçois mon guide de séduction en PDF avant l'appel, avec ma première réponse.",
       },
       {
         q: 'Où ont lieu les séances ?',
@@ -194,7 +211,7 @@ const fr: Dictionary = {
       },
       {
         q: 'Y a-t-il une garantie ?',
-        a: 'Le voyage immersif inclut une <strong>garantie satisfait ou remboursé</strong>. Pour choisir la formule qui te convient, le plus simple est d’en parler lors du premier appel gratuit.',
+        a: 'Oui, pour le voyage immersif : tu es <strong>remboursé si tu n’obtiens pas de résultats</strong>. Pour choisir la formule qui te convient, le plus simple est d’en parler lors du premier appel gratuit.',
       },
     ],
   },

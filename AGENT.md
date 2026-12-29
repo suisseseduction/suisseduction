@@ -32,7 +32,7 @@ The tone is direct, results-oriented, motivational, and respectful. The site sel
 Men in Switzerland (especially Lausanne and Geneva) who want help with:
 
 - Approaching women in public (**daygame**) or nightlife (**nightgame**)
-- Dating apps (**Tinder**, **Bumble**): profile photos, bios, and conversation strategy
+- Dating apps (**Tinder**, **Bumble**, **Hinge**): profile photos, bios, and conversation strategy
 - **Text game**: analyzing and improving message exchanges
 - Confidence, style, body language, and overcoming fear of rejection
 
@@ -40,9 +40,9 @@ Men in Switzerland (especially Lausanne and Geneva) who want help with:
 
 The `#about` section is a five-step stepper:
 
-1. **My approach**: 12 years of study and practice, coaching clients for several years
+1. **My approach**: 13 years of study and practice, coaching clients for several years
 2. **Intro call**: free, confidential 20-minute video call with no commitment
-3. **Personalized program**: tailored plan plus the coach's written method
+3. **Personalized program**: tailored plan that builds on the coach's written method
 4. **Practice**: real-world sessions in Lausanne or Geneva (day or night)
 5. **Review and next steps**: debrief after each session; iterative improvement
 
@@ -63,12 +63,12 @@ Source of truth: `prices` in `src/i18n/fr.ts` and `src/i18n/en.ts`.
 
 | Offering | Price |
 |----------|-------|
-| Intro call (20 min video) + seduction guide PDF | Free |
+| Intro call (20 min video) + seduction guide PDF (sent with the first reply) | Free |
 | Online coaching (video call) | 90 CHF/hour |
 | Nightgame (pub/club, Lausanne or Geneva, Fri/Sat evening) | 130 CHF/hour or 490 CHF/full evening |
 | Daygame (Lausanne or Geneva, Saturday) | 150 CHF/hour |
 | Dating app photoshoot + style coaching (5 retouched photos) | 600 CHF |
-| Immersion trip (Fri evening to Sun evening, money-back guarantee) | 2400 CHF |
+| Immersion trip (Fri evening to Sun evening, money-back guarantee if the client does not obtain results) | 2400 CHF |
 
 The contact form is the primary conversion path. Every "book" button on the page links to `#contact`. Leads also see `info@suisseduction.ch` in the footer.
 
@@ -127,6 +127,7 @@ Home page sections, in order (`src/components/`):
 | `Process.astro` | `#about` | Five-step stepper (CSS radio tabs on desktop, stacked cards on phones) |
 | `CtaBand.astro` | | Mid-page call to action |
 | `Services.astro` | `#services` | Six service cards with Lucide icons |
+| `Guide.astro` | `#guide` | The free guide: cover, topics and link to the form. The PDF itself is not published on the site |
 | `Pricing.astro` | `#prices` | Free first call card, four offer cards, immersion trip card |
 | `Faq.astro` | `#faq` | Native `<details>` accordion |
 | `Contact.astro` | `#contact` | Formspree form |

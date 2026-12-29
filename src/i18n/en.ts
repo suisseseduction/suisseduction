@@ -42,7 +42,7 @@ const en: Dictionary = {
         title: 'My approach',
         eyebrow: 'A method built on experience',
         paragraphs: [
-          'With <strong>12 years of passionate study and practice</strong>, I have achieved strong results in my own dating life. For several years, I have also coached clients and helped them make progress toward their dating goals.',
+          'With <strong>13 years of passionate study and practice</strong>, I have achieved strong results in my own dating life. For several years, I have also coached clients and helped them make progress toward their dating goals.',
           'Drawing on this experience, I have developed a <strong>practical, straightforward approach</strong> and <strong>focused exercises tailored to your goals</strong>.',
         ],
       },
@@ -59,7 +59,7 @@ const en: Dictionary = {
         eyebrow: 'Coaching shaped around you',
         paragraphs: [
           'If you decide to continue, I will build <strong>a programme around your goals</strong>.',
-          'You will also receive a practical guide to my method, covering each step <strong>from starting a conversation to building a deeper emotional connection and an intimate relationship</strong>.',
+          'It builds on my method, set out in the guide you receive with my first reply, covering each step <strong>from starting a conversation to building a deeper emotional connection and an intimate relationship</strong>.',
         ],
       },
       {
@@ -92,7 +92,7 @@ const en: Dictionary = {
       {
         icon: 'BookOpen',
         title: 'Simplified theory',
-        text: 'A clear, step-by-step guide to approaching, building a connection and moving a conversation forward. I have refined it over five years of experience.',
+        text: 'A clear, step-by-step guide to approaching, building a connection and moving a conversation forward, built on 13 years of study and practice.',
       },
       {
         icon: 'Sparkles',
@@ -107,7 +107,7 @@ const en: Dictionary = {
       {
         icon: 'Smartphone',
         title: 'Dating apps',
-        text: 'Photos, bio and opening messages on Tinder or Bumble, to show who you are without pretending to be someone else.',
+        text: 'Photos, bio and opening messages on Tinder, Bumble or Hinge, to show who you are without pretending to be someone else.',
       },
       {
         icon: 'MapPin',
@@ -121,6 +121,23 @@ const en: Dictionary = {
       },
     ],
   },
+  guide: {
+    label: 'The free guide',
+    heading: 'The Suisse Seduction Method',
+    text: 'A PDF guide in 14 chapters, from the first approach to a relationship, with a four-week practice plan.',
+    topicsLabel: 'What it covers',
+    topics: [
+      'The ground rules, with respect first',
+      'Body language and touch',
+      'Reading her signals',
+      'Daygame and nightgame',
+      'Texting and dating apps',
+      'Asking her out',
+    ],
+    button: 'Get the guide',
+    note: 'Free, sent by email with my first reply.',
+    coverAlt: 'Cover of the guide The Suisse Seduction Method',
+  },
   prices: {
     heading: 'Prices',
     subheading: 'Clear packages in Swiss francs. Everything starts with a free call.',
@@ -129,7 +146,7 @@ const en: Dictionary = {
       title: 'First conversation',
       price: 'Free',
       text: 'A 20-minute video call to discuss your goals and see if coaching is right for you.',
-      bonus: 'Included: my seduction guide as a free PDF.',
+      bonus: 'Free: my seduction guide as a PDF, sent with my first reply.',
       button: 'Book your free call',
     },
     offers: [
@@ -137,7 +154,7 @@ const en: Dictionary = {
         title: 'Online coaching',
         price: '90 CHF',
         unit: '/ hour',
-        description: 'A video call focused on your questions about dating, messaging, or apps such as Tinder and Bumble.',
+        description: 'A video call focused on your questions about dating, messaging, or apps such as Tinder, Bumble and Hinge.',
       },
       {
         title: 'Nightgame, pub or club',
@@ -178,7 +195,7 @@ const en: Dictionary = {
       },
       {
         q: 'How does the first call work?',
-        a: 'It is a free, no-obligation 20-minute video call. You tell me what you would like to improve and we decide together whether coaching is right for you. You also receive my seduction guide as a PDF.',
+        a: 'It is a free, no-obligation 20-minute video call. You tell me what you would like to improve and we decide together whether coaching is right for you. You receive my seduction guide as a PDF before the call, with my first reply.',
       },
       {
         q: 'Where do sessions take place?',
@@ -194,7 +211,7 @@ const en: Dictionary = {
       },
       {
         q: 'Is there a guarantee?',
-        a: 'The immersion trip includes a <strong>money-back guarantee</strong>. To find the package that suits you, the easiest way is to talk about it during the free first call.',
+        a: 'Yes, for the immersion trip: you get your <strong>money back if you do not obtain results</strong>. To find the package that suits you, the easiest way is to talk about it during the free first call.',
       },
     ],
   },

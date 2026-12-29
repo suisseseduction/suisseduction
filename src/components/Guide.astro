@@ -1,0 +1,50 @@
+---
+// The free guide sent with the first reply. The covers are page 1 of the PDFs
+// built in ../suisseduction-media/guide: re-export them if the cover changes.
+import { Picture } from 'astro:assets';
+import Icon from './Icon.astro';
+import coverFr from '../assets/guide-cover-fr.png';
+import coverEn from '../assets/guide-cover-en.png';
+import type { Dictionary } from '../i18n/types';
+
+interface Props { t: Dictionary }
+const { t } = Astro.props;
+const cover = t.locale === 'fr' ? coverFr : coverEn;
+---
+
+<section id="guide" class="section bg-ink text-white" aria-labelledby="guide-title">
+  <div class="container-page grid items-center gap-12 md:grid-cols-[minmax(0,20rem)_1fr] md:gap-16 lg:gap-24">
+    <div class="mx-auto w-full max-w-[15rem] md:max-w-none" data-animate>
+      <Picture
+        src={cover}
+        alt={t.guide.coverAlt}
+        formats={['avif', 'webp']}
+        widths={[320, 640, 900]}
+        sizes="(min-width: 768px) 320px, 240px"
+        class="guide-cover"
+      />
+    </div>
+
+    <div data-animate style="--delay: 100ms">
+      <span class="price-label">{t.guide.label}</span>
+      <h2 id="guide-title" class="m-0 text-3xl leading-tight font-bold md:text-4xl">{t.guide.heading}</h2>
+      <p class="mt-4 mb-0 max-w-xl text-lg leading-relaxed text-neutral-300">{t.guide.text}</p>
+
+      <h3 class="mt-8 mb-4 text-base">{t.guide.topicsLabel}</h3>
+      <ul class="grid max-w-2xl gap-x-8 gap-y-3 lg:grid-cols-2">
+        {t.guide.topics.map((topic) => (
+          <li class="flex items-start gap-3 text-neutral-200">
+            <Icon name="Check" class="mt-1 h-4 w-4 shrink-0" />
+            {topic}
+          </li>
+        ))}
+      </ul>
+
+      <a href="#contact" class="btn btn-light mt-9">
+        {t.guide.button}
+        <Icon name="ArrowRight" />
+      </a>
+      <p class="mt-4 mb-0 text-sm text-neutral-400">{t.guide.note}</p>
+    </div>
+  </div>
+</section>

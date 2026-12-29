@@ -71,6 +71,16 @@ export interface Dictionary {
     subheading: string;
     items: { icon: IconName; title: string; text: string }[];
   };
+  guide: {
+    label: string;
+    heading: string;
+    text: string;
+    topicsLabel: string;
+    topics: string[];
+    button: string;
+    note: string;
+    coverAlt: string;
+  };
   prices: {
     heading: string;
     subheading: string;
