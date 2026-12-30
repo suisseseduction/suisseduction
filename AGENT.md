@@ -225,7 +225,7 @@ The repository's **Settings → Pages → Build and deployment → Source** must
   - **Communicate coaching confidentiality accurately.** The coach considers privacy and confidentiality a priority in coaching conversations. You may state this commitment, but do not imply that Formspree or another third party guarantees confidentiality, restricted access, secure storage, or deletion unless its current handling and configuration confirm it.
   - **Keep privacy promises accurate.** Do not claim that enquiries are confidential, stored securely, deleted on request, or accessible only to particular people unless that is confirmed by the actual contact-form provider and its configuration. The legal page describes only what is known: GitHub Pages hosting, Formspree processing, no cookies or analytics. Update it if any of that changes (for example, adding analytics or a new form provider).
   - **Do not invent claims or policies.** No new statistics, guarantees, refund terms or payment details unless the user provides them.
-  - **Avoid em dashes in website copy.** Use commas, colons, parentheses, or separate sentences instead.
+  - **No em dashes or colons in website copy.** Use commas or separate sentences instead. Write the way the coach would talk to a client (first person, short plain sentences, "on" rather than "nous" in French) and keep bold to one phrase per paragraph at most.
 - **Formspree is external.** Changing the form endpoint or fields requires updating the Formspree dashboard configuration as well as `Contact.astro`.
 - **Custom domain.** Do not remove or rename `public/CNAME` without coordinating DNS and GitHub Pages settings.
 

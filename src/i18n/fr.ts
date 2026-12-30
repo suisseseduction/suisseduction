@@ -7,7 +7,7 @@ const fr: Dictionary = {
   meta: {
     title: 'Coach en séduction à Lausanne et Genève | Suisse Seduction',
     description:
-      'Coaching privé en séduction en Suisse romande : séances en ligne ou sur le terrain à Lausanne et Genève, apps de rencontre et text game. Premier appel gratuit.',
+      'Coaching privé en séduction en Suisse romande, en ligne ou sur le terrain à Lausanne et Genève. Apps de rencontre, text game, daygame et nightgame. Premier appel gratuit.',
   },
   a11y: {
     skipToContent: 'Aller au contenu',
@@ -27,107 +27,107 @@ const fr: Dictionary = {
     book: 'Appel gratuit',
   },
   hero: {
-    eyebrow: 'Coach en séduction · Lausanne et Genève',
+    eyebrow: 'Coach en séduction à Lausanne et Genève',
     title: 'Gagne en assurance et crée de vraies rencontres.',
-    lead: 'Un coaching personnalisé, en ligne ou sur le terrain, pour aborder, échanger et séduire avec naturel. Discret et adapté à ton rythme.',
+    lead: "Je t'aide à aborder, à tenir une conversation et à séduire en restant toi-même. On travaille en ligne ou sur le terrain, à ton rythme et en toute discrétion.",
     primaryCta: "Réserver l'appel gratuit",
     secondaryCta: 'Voir les tarifs',
     note: '20 minutes en vidéo, sans engagement',
   },
   process: {
     heading: 'Le processus',
-    subheading: 'Comment se déroule le coaching, étape par étape.',
+    subheading: 'Du premier appel au bilan, voici comment je travaille.',
     steps: [
       {
         title: 'Mon approche',
-        eyebrow: "Une méthode fondée sur l'expérience",
+        eyebrow: "13 ans d'étude et de pratique",
         paragraphs: [
-          "Après <strong>13 années d'étude et de pratique menées avec passion</strong>, j'ai obtenu de très bons résultats dans ma propre vie amoureuse. Depuis plusieurs années, j'accompagne également des clients et les aide à progresser dans leur parcours amoureux.",
-          "Fort de cette expérience, j'ai développé <strong>une approche simple et concrète</strong>, ainsi que des exercices ciblés et adaptés à tes objectifs.",
+          "J'étudie et je pratique la séduction <strong>depuis 13 ans</strong>, par passion. Ça m'a très bien réussi dans ma propre vie amoureuse, et depuis plusieurs années j'aide aussi des clients à avancer dans la leur.",
+          "J'en ai tiré une méthode simple, avec des exercices que je choisis selon tes objectifs.",
         ],
       },
       {
         title: 'Premier échange',
-        eyebrow: 'Un premier échange en toute confiance',
+        eyebrow: '20 minutes pour faire connaissance',
         paragraphs: [
-          "Lors d'un <strong>appel vidéo gratuit de 20 minutes, sans engagement</strong>, nous faisons le point sur tes besoins.",
-          'Tu me dis ce que tu souhaites améliorer, puis nous voyons si le coaching correspond à tes attentes. <strong>Tout ce que tu partages avec moi reste confidentiel.</strong>',
+          "On commence par un <strong>appel vidéo gratuit de 20 minutes</strong>, sans engagement. Tu me racontes où tu en es et ce que tu aimerais changer, et on voit si le coaching te convient.",
+          'Tout ce que tu partages avec moi reste confidentiel.',
         ],
       },
       {
         title: 'Programme personnalisé',
-        eyebrow: 'Un accompagnement adapté à toi',
+        eyebrow: 'On part de là où tu en es',
         paragraphs: [
-          'Si tu souhaites continuer, je prépare <strong>un programme adapté à tes objectifs</strong>.',
-          "Il s'appuie sur ma méthode, présentée dans le guide que tu reçois avec ma première réponse, <strong>de la première approche à la construction d'une relation plus profonde, fondée sur la complicité et l'intimité</strong>.",
+          'Si tu veux continuer, je te prépare un programme selon tes objectifs.',
+          "Il suit ma méthode, celle du guide que tu reçois avec ma première réponse. Elle va <strong>de la première approche jusqu'à une vraie relation</strong>, avec de la complicité et de l'intimité.",
         ],
       },
       {
         title: 'Mise en pratique',
-        eyebrow: 'Apprendre en situation réelle',
+        eyebrow: 'Sur le terrain, avec moi',
         paragraphs: [
-          'Nous nous retrouvons à <strong>Lausanne ou Genève</strong>, en journée ou en soirée, selon la formule choisie.',
-          "Je te montre concrètement <strong>comment susciter l'intérêt au fil d'une conversation</strong> et t'explique ce qui rend un échange vivant et naturel. Ensuite, <strong>tu t'exerces pas à pas</strong>, avec <strong>mes conseils et des retours clairs à chaque étape</strong>. <strong>Nous adaptons le rythme à ton niveau de confort</strong> pour t'aider à comprendre ce que tu peux améliorer après chaque interaction.",
+          'On se retrouve à <strong>Lausanne ou Genève</strong>, en journée ou en soirée selon la formule choisie.',
+          "Je te montre d'abord comment éveiller l'intérêt pendant une conversation, et je t'explique ce qui la rend vivante. Ensuite, c'est à toi. Je te conseille au fur et à mesure et, après chaque interaction, je te dis ce que tu peux améliorer. Si tu n'es pas à l'aise, on ralentit.",
         ],
       },
       {
         title: 'Bilan et suite',
-        eyebrow: 'Des progrès qui se construisent',
+        eyebrow: 'On fait le point après chaque séance',
         paragraphs: [
-          "Rejoins les centaines de clients qui ont progressé dans leurs relations. Chaque séance t'aide à pratiquer, à reconnaître <strong>tes progrès</strong> et à te sentir plus à l'aise pour engager la conversation et créer une interaction détendue avec une femme.",
-          'Après chaque séance, nous faisons le point, <strong>identifions les points à améliorer et fixons des prochaines étapes claires</strong>. Tu repars avec <strong>des outils concrets</strong> et <strong>davantage de confiance</strong> pour continuer à progresser de manière autonome.',
+          "On regarde ce qui s'est bien passé, ce qu'il reste à améliorer et <strong>ce que tu vas travailler ensuite</strong>. Tu repars avec de quoi continuer à progresser par toi-même.",
+          "Des centaines de clients ont déjà progressé dans leurs relations. Chaque séance te fait pratiquer et t'aide à être plus à l'aise pour engager la conversation avec une femme.",
         ],
       },
     ],
   },
   ctaBand: {
-    title: 'Prêt à faire le premier pas ?',
-    text: 'Le premier appel dure 20 minutes, il est gratuit et sans engagement.',
+    title: 'On en parle ?',
+    text: "Le premier appel dure 20 minutes. Il est gratuit et ne t'engage à rien.",
     button: "Réserver l'appel gratuit",
   },
   services: {
     heading: 'Services',
-    subheading: 'Tout ce que nous pouvons travailler ensemble.',
+    subheading: "Ce qu'on peut travailler ensemble, selon tes besoins.",
     items: [
       {
         icon: 'BookOpen',
         title: 'Théorie simplifiée',
-        text: "Un guide clair, étape par étape, pour aborder, créer une connexion et faire évoluer l'échange, fondé sur 13 ans d'étude et de pratique.",
+        text: "Un guide qui explique simplement comment aborder, créer un lien et faire avancer une conversation. Il s'appuie sur mes 13 ans d'étude et de pratique.",
       },
       {
         icon: 'Sparkles',
         title: 'Augmenter ta valeur',
-        text: 'Tenue, posture, langage corporel, voix et présence en ligne : une première impression authentique, cohérente avec ta personnalité.',
+        text: 'On revoit ta tenue, ta posture, tes gestes, ta voix et ta présence en ligne pour que tu fasses bonne impression sans te déguiser.',
       },
       {
         icon: 'Target',
         title: 'Motivation',
-        text: "Passer à l'action, apprivoiser la peur du rejet et apprendre de chaque expérience, avec des objectifs concrets et à ton rythme.",
+        text: "Avoir peur du rejet, c'est normal. On se fixe des objectifs, tu passes à l'action à ton rythme et tu apprends de chaque essai.",
       },
       {
         icon: 'Smartphone',
         title: 'Apps de rencontre',
-        text: 'Photos, présentation et premiers messages sur Tinder, Bumble ou Hinge, pour montrer qui tu es sans jouer un personnage.',
+        text: 'On retravaille tes photos, ta bio et tes premiers messages sur Tinder, Bumble ou Hinge. Pas besoin de jouer un personnage.',
       },
       {
         icon: 'MapPin',
         title: 'Nightgame et Daygame',
-        text: "Pratique en situation réelle à Lausanne ou Genève : je te montre une approche, tu essaies avec mes retours, puis nous faisons le bilan.",
+        text: 'On sort à Lausanne ou à Genève. Je te montre une approche, tu essaies à ton tour, puis on en discute.',
       },
       {
         icon: 'MessageCircle',
         title: 'Text game',
-        text: 'Ton, rythme et bon moment pour proposer un rendez-vous : des messages naturels qui te ressemblent.',
+        text: 'Quoi écrire, quand répondre et à quel moment proposer un rendez-vous, avec tes mots à toi.',
       },
     ],
   },
   guide: {
     label: 'Le guide offert',
     heading: 'La méthode Suisse Seduction',
-    text: 'Un guide PDF en 14 chapitres, de la première approche à la relation, avec un plan de pratique sur quatre semaines.',
-    topicsLabel: 'Au programme',
+    text: 'Un PDF de 14 chapitres qui va de la première approche à la relation, avec un plan de pratique sur quatre semaines.',
+    topicsLabel: 'Dans le guide',
     topics: [
-      'Les règles de base, avec le respect avant tout',
+      'Les règles de base et le respect',
       'Langage corporel et contact',
       'Lire ses signaux',
       'Daygame et nightgame',
@@ -135,18 +135,18 @@ const fr: Dictionary = {
       'Proposer un rendez-vous',
     ],
     button: 'Recevoir le guide',
-    note: 'Gratuit, envoyé par e-mail avec ma première réponse.',
+    note: "Il est gratuit. Je te l'envoie par e-mail avec ma première réponse.",
     coverAlt: 'Couverture du guide La méthode Suisse Seduction',
   },
   prices: {
     heading: 'Tarifs',
-    subheading: 'Des formules claires, en francs suisses. Tout commence par un appel gratuit.',
+    subheading: 'Les prix sont en francs suisses et le premier appel est gratuit.',
     intro: {
       label: 'Pour commencer',
       title: 'Premier échange',
       price: 'Gratuit',
-      text: 'Un appel vidéo de 20 minutes pour faire le point sur tes objectifs et voir si le coaching te convient.',
-      bonus: 'Offert : mon guide de séduction en PDF, envoyé avec ma première réponse.',
+      text: 'On parle 20 minutes en vidéo de ce que tu cherches et on voit si le coaching te convient.',
+      bonus: "Je t'offre aussi mon guide de séduction en PDF, envoyé avec ma première réponse.",
       button: "Réserver l'appel gratuit",
     },
     offers: [
@@ -154,25 +154,25 @@ const fr: Dictionary = {
         title: 'Coaching en ligne',
         price: '90 CHF',
         unit: '/ heure',
-        description: 'Appel vidéo consacré à tes questions : rencontres, messages ou applications comme Tinder, Bumble et Hinge.',
+        description: 'Un appel vidéo pour tes questions sur les rencontres, tes messages ou des applications comme Tinder, Bumble et Hinge.',
       },
       {
         title: 'Nightgame, pub ou club',
         price: '130 CHF',
         unit: '/ heure',
-        description: 'Coaching en face à face à Lausanne ou Genève, le vendredi ou le samedi soir.',
-        extra: '<strong>Soirée complète :</strong> 490 CHF',
+        description: 'On sort ensemble à Lausanne ou à Genève, le vendredi ou le samedi soir.',
+        extra: '<strong>490 CHF</strong> la soirée complète',
       },
       {
         title: 'Daygame',
         price: '150 CHF',
         unit: '/ heure',
-        description: 'Coaching en face à face à Lausanne ou Genève, le samedi.',
+        description: 'On se retrouve à Lausanne ou à Genève, le samedi.',
       },
       {
         title: 'Shooting pour applications',
         price: '600 CHF',
-        description: 'Coaching en style et séance photo avec 5 photos professionnelles retouchées.',
+        description: 'Des conseils de style et une séance photo. Tu reçois 5 photos professionnelles retouchées.',
       },
     ],
     immersion: {
@@ -180,47 +180,46 @@ const fr: Dictionary = {
       title: 'Voyage immersif',
       price: '2400 CHF',
       description:
-        'Un week-end de coaching, du vendredi soir au dimanche soir, dans la ville de ton choix.',
-      extra: '<strong>Remboursé si tu n’obtiens pas de résultats.</strong>',
+        'Un week-end de coaching dans la ville de ton choix, du vendredi soir au dimanche soir.',
+      extra: "<strong>Remboursé si tu n'obtiens pas de résultats.</strong>",
     },
     book: 'Réserver',
   },
   faq: {
     heading: 'Questions fréquentes',
-    subheading: 'Ce que les clients demandent le plus souvent avant de commencer.',
+    subheading: "Ce qu'on me demande le plus souvent avant de commencer.",
     items: [
       {
         q: "À qui s'adresse le coaching ?",
-        a: "Aux hommes qui veulent se sentir plus à l'aise dans les rencontres, en journée, en soirée ou sur les applications. Que tu débutes ou que tu aies déjà de l'expérience, le programme part de ton niveau et de tes objectifs.",
+        a: "Aux hommes qui veulent être plus à l'aise pour rencontrer des femmes, que ce soit en journée, en soirée ou sur les applications. Peu importe si tu débutes ou si tu as déjà de l'expérience, on part de ton niveau.",
       },
       {
         q: 'Comment se passe le premier appel ?',
-        a: "C'est un appel vidéo gratuit de 20 minutes, sans engagement. Tu m'expliques ce que tu souhaites améliorer et nous voyons ensemble si le coaching te convient. Tu reçois mon guide de séduction en PDF avant l'appel, avec ma première réponse.",
+        a: "On s'appelle en vidéo pendant 20 minutes. C'est gratuit et sans engagement. Tu m'expliques ce que tu aimerais améliorer et on décide ensemble si le coaching te convient. Tu auras déjà mon guide en PDF, que je t'envoie avec ma première réponse.",
       },
       {
         q: 'Où ont lieu les séances ?',
-        a: "En ligne par appel vidéo, ou en face à face à Lausanne et à Genève. Le nightgame a lieu le vendredi ou le samedi soir, le daygame le samedi. Le voyage immersif se déroule dans la ville de ton choix.",
+        a: "En vidéo, ou en face à face à Lausanne et à Genève. Le nightgame se fait le vendredi ou le samedi soir, le daygame le samedi. Pour le voyage immersif, c'est toi qui choisis la ville.",
       },
       {
         q: 'Ce que je partage reste-t-il confidentiel ?',
-        a: 'La confidentialité est une priorité pour moi : ce dont nous parlons pendant le coaching reste entre nous. Pour savoir comment sont traitées les données du formulaire de contact, consulte la <a href="/mentions-legales/">politique de confidentialité</a>.',
+        a: 'Oui, ce dont on parle pendant le coaching reste entre nous. Pour savoir comment sont traitées les données du formulaire de contact, consulte la <a href="/mentions-legales/">politique de confidentialité</a>.',
       },
       {
         q: 'Quelle est ton approche du respect et du consentement ?',
-        a: "Le coaching repose sur des échanges honnêtes et respectueux. Tu apprends à créer une conversation agréable pour les deux personnes, à lire les signaux de l'autre et à accepter un refus avec calme. Pas de manipulation, pas d'insistance.",
+        a: "Je t'apprends à avoir des échanges honnêtes, agréables pour toi comme pour elle. Ça veut dire faire attention à ses signaux et accepter un refus calmement. Je n'enseigne ni la manipulation ni l'insistance.",
       },
       {
         q: 'Y a-t-il une garantie ?',
-        a: 'Oui, pour le voyage immersif : tu es <strong>remboursé si tu n’obtiens pas de résultats</strong>. Pour choisir la formule qui te convient, le plus simple est d’en parler lors du premier appel gratuit.',
+        a: "Oui, pour le voyage immersif. Si tu n'obtiens pas de résultats, tu es <strong>remboursé</strong>. Et si tu hésites entre plusieurs formules, on peut en parler pendant le premier appel.",
       },
     ],
   },
   contact: {
     heading: 'Contact',
     subheading: [
-      'Prêt à transformer ta vie amoureuse ?',
-      'Contacte-moi pour un coaching personnalisé',
-      'et reçois gratuitement mon guide exclusif de séduction.',
+      'Écris-moi quelques mots sur ta situation.',
+      "Je te réponds et je t'envoie mon guide de séduction, gratuitement.",
     ],
     privacyNote: 'Toutes les informations que tu me confies resteront toujours confidentielles.',
     fields: {
@@ -233,7 +232,7 @@ const fr: Dictionary = {
     sending: 'Envoi en cours…',
     success: {
       title: 'Merci, ton message est envoyé !',
-      text: 'Je te réponds dès que possible, avec ton guide de séduction gratuit.',
+      text: "Je te réponds dès que possible et je t'envoie le guide en même temps.",
     },
     error:
       'Ton message n\'a pas pu être envoyé. Réessaie dans un instant ou écris-moi à <a href="mailto:info@suisseduction.ch">info@suisseduction.ch</a>.',

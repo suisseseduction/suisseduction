@@ -40,7 +40,7 @@ const { intro, offers, immersion } = t.prices;
           <p class="price-amount">{o.price} {o.unit && <span>{o.unit}</span>}</p>
           <p class="price-text">{o.description}</p>
           {o.extra && <p class="price-extra" set:html={o.extra} />}
-          <a href="#contact" class="price-link" aria-label={`${t.prices.book}: ${o.title}`}>
+          <a href="#contact" class="price-link" aria-label={`${t.prices.book}, ${o.title}`}>
             {t.prices.book}
             <Icon name="ArrowRight" />
           </a>
